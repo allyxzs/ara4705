@@ -1,0 +1,10 @@
+name: ara4705
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dramaturgy Planner — Local dramaturgy planner with goals, tasks, deadlines and on-device reminders (ARA 4705, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4705:
+    main: src/main.cr
